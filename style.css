@@ -1,0 +1,104 @@
+/* Fuente general */
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #f7f9fc, #e9eef5);
+  color: #333;
+}
+
+/* Contenedor principal */
+.contenedor {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  min-height: 100vh;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* Imagen de portada */
+.imagen-portada {
+  width: 35%;
+  max-width: 750px;
+  height: auto;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  margin-bottom: 10px;
+}
+
+/* Títulos */
+h1 {
+  font-size: 2.5em;
+  color: #1a237e;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+h2 {
+  font-size: 1.6em;
+  color: #3949ab;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+/* Párrafo */
+p {
+  font-size: 1.1em;
+  line-height: 1.7;
+  max-width: 700px;
+  margin: 0 auto 30px auto;
+  color: #444;
+}
+
+/* Botón */
+.boton {
+  display: inline-block;
+  background: #3949ab;
+  color: #fff;
+  text-decoration: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(57, 73, 171, 0.3);
+}
+
+.boton:hover {
+  background: #1a237e;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(57, 73, 171, 0.4);
+}
+
+/* Footer */
+footer.pie {
+  margin-top: 40px;
+  font-size: 0.95em;
+  color: #555;
+  border-top: 1px solid #ccc;
+  padding-top: 15px;
+}
+
+footer strong {
+  color: #1a237e;
+}
+
+/* Adaptación móvil */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 2em;
+  }
+
+  h2 {
+    font-size: 1.3em;
+  }
+
+  p {
+    font-size: 1em;
+  }
+
+  .imagen-portada {
+    max-width: 90%;
+  }
+}
